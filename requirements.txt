@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain_classic
+langchain_groq
+langchain_core
+langchain_community
+validators
+unstructured
